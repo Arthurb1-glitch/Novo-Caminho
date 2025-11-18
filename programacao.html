@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programação — Novo Caminho</title>
+  <script src="js/main.js" defer></script>
+  <meta name="description" content="Confira a programação semanal e mensal da Igreja Novo Caminho">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <img src="Terracota.png" alt="Logo da Igreja" style="height:40px" onerror="this.style.display='none'">
+        <h1>Programação</h1>
+      </div>
+      <nav class="desktop">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="programacao.html">Programação</a>
+        <a href="Ministerio.Infantil.html">Ministério Infantil</a>
+        <a href="celulas.html">Células</a>
+        <a href="contato.html">Contato</a>
+        <a href="volts.html">Seja voluntário</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Programação Semanal</h2>
+      <div class="schedule">
+        <div class="event">
+          <h3>Cultos Dominicais</h3>
+          <p><strong>Domingos</strong> às <strong>10:00</strong> e <strong>18:00</strong></p>
+          <p class="muted">Celebração, Palavra e comunhão para toda a família.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Células</h3>
+          <p><strong>Terças</strong> às <strong>20:00</strong></p>
+          <p class="muted">Encontros nos lares para comunhão, discipulado e missão.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Células Jovens</h3>
+          <p><strong>Sábados</strong> às <strong>14:00</strong></p>
+          <p class="muted">Ambiente descontraído e profundo para adolescentes e jovens.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Torre de Oração</h3>
+          <p><strong>Sextas</strong> às <strong>20:00</strong></p>
+          <p class="muted">Intercessão intensa pela cidade, igreja e nações.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Sala de Oração Mulheres</h3>
+          <p><strong>Sextas</strong> às <strong>15:00</strong></p>
+          <p class="muted">Momento de intercessão e comunhão entre mulheres.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Sala de Oração Homens</h3>
+          <p><strong>Segundas</strong> às <strong>06:30</strong></p>
+          <p class="muted">Homens em oração por suas famílias, igreja e cidade.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:40px">
+      <h2>Eventos Mensais</h2>
+      <div class="schedule">
+        <div class="event">
+          <h3>Culto de Mulheres</h3>
+          <p><strong>1 vez por mês</strong></p>
+          <p class="muted">Encontro inspirador para mulheres de todas as idades.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Culto de Homens</h3>
+          <p><strong>1 vez por mês</strong></p>
+          <p class="muted">Fortalecimento espiritual e comunhão entre homens.</p>
+        </div>
+
+        <br>
+
+        <div class="event">
+          <h3>Culto de Jovens</h3>
+          <p><strong>1 vez por mês</strong></p>
+          <p class="muted">Adoração vibrante, Palavra relevante e muita energia.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer style="margin-top:40px">
+    <div style="display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; text-align: center">
+      <img src="Terracota.png" alt="" style="height:38px; width:auto; filter:grayscale(1); opacity:.9" onerror="this.style.display='none'">
+      <div>
+        <div style="font-weight:600">Novo Caminho</div>
+        <div class="muted" style="font-size:13px">&copy; <span id="ano"></span> — Todos os direitos reservados</div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" style="display:none">
+    <div class="panel">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="programacao.html">Programação</a>
+      <a href="Ministerio.Infantil.html">Ministério Infantil</a>
+      <a href="celulas.html">Células</a>
+      <a href="contato.html">Contato</a>
+      <a href="volts.html">Seja voluntário</a>
+    </div>
+    <button class="hamburger" aria-expanded="false" aria-controls="mobile-menu" id="btn-hamburger">☰</button>
+  </div>
+ </body>
+</html>

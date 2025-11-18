@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novo Caminho — Bem-vindo</title>
+  <script src="main.js" defer></script>
+  <meta name="description" content="Site oficial da Igreja Novo Caminho — cultos, ministérios, programação e contato">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <img src="Terracota.png" alt="Logo da Igreja" onerror="this.style.display='none'">
+        <h1>Novo Caminho</h1>
+      </div>
+      <nav class="desktop" aria-label="Menu principal">
+        <a href="index.html" class="active">Início</a>
+        <a href="sobre.html">Sobre nós</a>
+        <a href="programacao.html">Programação</a>
+        <a href="Ministerio.Infantil.html">Ministério Infantil</a>
+        <a href="celulas.html">Células</a>
+        <a href="contato.html">Contato</a>
+        <a href="volts.html">Seja voluntário</a>
+      </nav>
+      <button class="hamburger" aria-expanded="false" aria-controls="mobile-menu" id="btn-hamburger">☰</button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true">
+    <div class="panel">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="programacao.html">Programação</a>
+      <a href="Ministerio.Infantil.html">Ministério Infantil</a>
+      <a href="celulas.html">Células</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </div>
+
+  <section class="hero-carousel">
+    <div class="carousel" aria-roledescription="carousel">
+      <div class="carousel-track" id="carousel-track">
+        <img src="2.png" alt="Banner 1">
+        <img src="3.png" alt="Banner 2">
+        <img src="1.png" alt="Banner 3">
+        <img src="4.png" alt="Banner 3">
+      </div>
+      <button class="carousel-button prev" id="btn-prev" aria-label="Imagem anterior" type="button">❮</button>
+      <button class="carousel-button next" id="btn-next" aria-label="Próxima imagem" type="button">❯</button>
+    </div>
+  </section>
+
+    <main class="container">
+      <section id="welcome">
+     <!-- Texto -->
+      <div class="text-block">
+        <h2>
+          Seja bem-vindo à <span style="color:var(--accent)">Igreja Novo Caminho</span>
+        </h2>
+        <p>
+          Somos uma comunidade que busca viver a fé na prática com cultos dinâmicos, ministérios para toda a família e cuidado pastoral. 
+          Venha nos visitar e fazer parte dessa família!
+        </p>
+      <p class="muted">Um recadinho dos nossos pastores para você:</p>
+    </div>
+
+    <div class="video-block">
+      <iframe
+        src="https://www.youtube.com/embed/Fj8Pb53LCGA?si=Ps2mEiuXxB5p2oka"
+        title="YouTube video player"
+        allowfullscreen
+      ></iframe>
+
+      <br>
+
+      <br>
+
+        <a class="btn" href="sobre.html">Saiba mais sobre nós</a>
+      </div>
+
+  <section>
+    <div class="grid animate">
+      <article class="card">
+  <h3>Horários</h3>
+  <h4>Cultos</h4>
+  <p class="muted">Domingos 10:00</p>
+  <p class="muted">Domingos 18:00</p>
+  <h4>Célula</h4>
+  <p class="muted">Terças 20:00</p>
+  <h4>Célula dos adolescentes</h4>
+  <p class="muted">Sábados 14:00</p>
+</article>
+
+      <article class="card">
+        <h3>Missão</h3>
+        <p class="muted">Ser um <strong>refúgio</strong> para os cansados, um lugar de cura e restauração, guiando pessoas a descobrirem seu <strong>propósito</strong> em Cristo e vivendo com a esperança da <strong>eternidade</strong>.</p>
+      </article>
+
+      <article class="card">
+        <h3>Visão</h3>
+        <p class="muted">Ser uma igreja que <strong>reflete o coração do Pai</strong>, acolhendo e restaurando vidas, capacitando discípulos e preparando o povo para o encontro com Cristo.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <img src="Terracota.png" alt="" style="height:38px; width:auto; filter:grayscale(1); opacity:.9" onerror="this.style.display='none'">
+    <div>
+      <div style="font-weight:600">Novo Caminho</div>
+      <div class="muted" style="font-size:13px">&copy; <span id="ano"></span> — Todos os direitos reservados</div>
+    </div>
+  </footer>
+
